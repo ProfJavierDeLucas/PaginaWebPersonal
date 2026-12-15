@@ -167,6 +167,17 @@
         justify-self: start;
       }
     }
+  
+    .members-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:14px;margin:1rem 0;}
+    .member{display:flex;align-items:flex-start;gap:14px;background:#fff;border:1px solid var(--line2);border-radius:8px;padding:14px;box-shadow:0 1px 5px rgba(0,0,0,.05);}
+    .member h3{margin:0 0 .25rem;}
+    .member p{margin:.25rem 0 .45rem;}
+    .member-photo{width:108px;height:144px;object-fit:cover;border-radius:6px;flex-shrink:0;}
+    .affiliation{font-size:.92rem;color:var(--brand-dark);font-weight:bold;}
+    .translation{font-size:.92rem;color:var(--muted);}
+    .translation summary{cursor:pointer;color:var(--link);}
+    .achievements li{margin:.65rem 0;}
+    @media(max-width:420px){.member-photo{width:84px;height:112px;}}
   </style>
 </head>
 
@@ -186,6 +197,9 @@
           <li><a href="#en">English</a></li>
           <li><a href="#pl">Polski</a></li>
           <li><a href="#gamma">Gamma</a></li>
+          <li><a href="#members">People / Zespół</a></li>
+          <li><a href="#achievements">Achievements / Osiągnięcia</a></li>
+          <li><a href="#activities">Activities</a></li>
           <li><a href="#students">For students / Dla studentów</a></li>
           <li><a href="#links">Links</a></li>
         </ul>
@@ -199,10 +213,63 @@
       <div class="box">
         <p class="small">
           GAMMA (Geometry and Applications: Modern Mathematical Approaches) is both a <strong>research group</strong> and a <strong>formation environment</strong> for students, doctoral, and postdoctoral researchers.
-          Gamma has a seminar whose talks and lecture series are <strong>publicly available on YouTube</strong> and can be used for independent study.
+          The group develops mathematical foundations and applications of geometric mechanics, field theories and differential equations. Its <a href="https://www.gamma-seminar.com/">weekly international seminar</a> and <a href="https://www.youtube.com/@GammaSeminar">public video archive</a> support research and independent study.
         </p>
       </div>
     </section>
+
+    <section id="members">
+<h2>GAMMA research group — people / Zespół badawczy</h2>
+<p>GAMMA is a research network based at the University of Warsaw, bringing together researchers in Poland, Spain and Belgium, doctoral candidates and students. The following roster reflects the group's current research activity (December 2026); institutional affiliations do not imply employment at the University of Warsaw.</p>
+<div class="members-grid"><article class="member"><div><h3><a href="index.html">Javier de Lucas Araujo</a></h3><p class="affiliation">University of Warsaw · CRM Montréal (external associate member)</p><p>Group leader; differential geometry, Lie systems, geometric mechanics, field theories and reductions. Simons–CRM Professor (2023); Dean's research prize (2021).</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Kierownik grupy; geometria różniczkowa, układy Liego, mechanika geometryczna, teorie pól i redukcje. Profesor Simons–CRM (2023); nagroda dziekana za osiągnięcia naukowe (2021).</p></details></div></article>
+<article class="member" id="xavier-rivas"><img class="member-photo" src="data:image/webp;base64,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" alt="Xavier Rivas Guijarro" width="144" height="192" loading="lazy" /><div><h3><a href="https://xrivas.com/">Xavier Rivas Guijarro</a></h3><p class="affiliation">Universitat Rovira i Virgili, Tarragona, Spain</p><p>Co-organiser of the GAMMA Seminar; PhD in Applied Mathematics (UPC, 2021); contact geometry, geometric mechanics and field theory. Co-author of the 2026 foundational paper on k-contact geometry.</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Współorganizator seminarium GAMMA; doktorat z matematyki stosowanej (UPC, 2021); geometria kontaktowa, mechanika geometryczna i teorie pól. Współautor pracy o podstawach geometrii k-kontaktowej z 2026 r.</p></details></div></article>
+<article class="member"><div><h3><a href="https://iuma.unizar.es/personal/silvia-vilarino-fernandez">Silvia Vilariño Fernández</a></h3><p class="affiliation">University of Zaragoza, Spain</p><p>Geometric field theories, k-symplectic and k-polycosymplectic structures, and reduction. Co-author of the 2023 k-polycosymplectic reduction paper.</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Geometryczne teorie pól, struktury k-symplektyczne i k-polikozymplektyczne oraz redukcja. Współautorka pracy o redukcji k-polikozymplektycznej z 2023 r.</p></details></div></article>
+<article class="member"><div><h3><a href="https://www.alopezgordon.xyz/">Asier López-Gordón</a></h3><p class="affiliation">University of Łódź, Poland</p><p>Assistant professor (adiunkt); previously postdoctoral researcher at IM PAN. PhD on the geometry of dissipation (2024); research on contact mechanics and dissipative systems.</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Adiunkt; wcześniej badacz podoktorski w IM PAN. Doktorat dotyczący geometrii dyssypacji (2024); badania nad mechaniką kontaktową i układami dyssypatywnymi.</p></details></div></article>
+<article class="member"><div><h3><a href="https://bmzawora.github.io/">Bartosz Maciej Zawora</a></h3><p class="affiliation">KU Leuven, Belgium</p><p>Postdoctoral researcher; PhD with distinction (2026). Geometric reduction and energy–momentum methods. Recipient of the Glazer master's thesis award and joint GSI 2025 honourable mention.</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Badacz podoktorski; doktorat z wyróżnieniem (2026). Redukcje geometryczne i metody energia–pęd. Laureat nagrody Glazerów za pracę magisterską oraz współlaureat wyróżnienia GSI 2025.</p></details></div></article>
+<article class="member"><div><h3><a href="detailed.html#students">Julia Lange</a></h3><p class="affiliation">University of Warsaw</p><p>PhD thesis deposited and under evaluation; Hamilton–Jacobi theory on twisted Poisson and k-contact manifolds. Joint GSI 2025 honourable mention; faculty teaching distinction (2024).</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Rozprawa doktorska złożona i w trakcie oceny; teoria Hamiltona–Jacobiego na rozmaitościach skręconych Poissona i k-kontaktowych. Współlaureatka wyróżnienia GSI 2025; wyróżnienie dydaktyczne Wydziału Fizyki (2024).</p></details></div></article>
+<article class="member"><div><h3><a href="https://doi.org/10.1088/1751-8121/aec702">Tomasz Sobczak</a></h3><p class="affiliation">University of Warsaw</p><p>Third-year PhD student; co-author of Foundations on k-contact geometry (J. Phys. A, 2026) and k-contact Lie systems: theory and applications (Geometric Mechanics, 2026).</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Doktorant trzeciego roku; współautor prac Foundations on k-contact geometry (J. Phys. A, 2026) oraz k-contact Lie systems: theory and applications (Geometric Mechanics, 2026).</p></details></div></article>
+<article class="member"><div><h3><a href="https://www.mimuw.edu.pl/en/employees/382403/">Adam Maskalaniec</a></h3><p class="affiliation">University of Warsaw · IM PAN (PRELUDIUM project)</p><p>Third-year PhD student, supervised jointly with Janusz Grabowski; PI of the NCN PRELUDIUM project on a k-contact formulation of relativistic hydrodynamics (2026). Co-author of publications on cosymplectic reduction and pseudo-gauge transformations.</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Doktorant trzeciego roku pod opieką Janusza Grabowskiego i Javiera de Lucasa; kierownik projektu NCN PRELUDIUM dotyczącego k-kontaktowego sformułowania hydrodynamiki relatywistycznej (2026). Współautor prac o redukcji kosymplektycznej i transformacjach pseudocechowania.</p></details></div></article>
+<article class="member"><div><h3><a href="detailed.html#students">M. Wojtkowiak</a></h3><p class="affiliation">University of Warsaw</p><p>Master's student; bachelor's thesis on canonoid transformations (2025); ongoing research on contact canonoid transformations.</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Student studiów drugiego stopnia; praca licencjacka o transformacjach kanonoidalnych (2025); badania nad kontaktowymi transformacjami kanonoidalnymi.</p></details></div></article>
+<article class="member"><div><h3><a href="detailed.html#students">M. Flis</a></h3><p class="affiliation">University of Warsaw</p><p>Master's student; bachelor's thesis on Lie group symmetries of differential equations and applications (2025).</p><details class="translation"><summary>Po polsku</summary><p lang="pl">Studia drugiego stopnia; praca licencjacka o symetriach grup Liego równań różniczkowych i ich zastosowaniach (2025).</p></details></div></article></div>
+</section>
+<section id="achievements">
+<h2>Selected achievements, awards and funding / Wybrane osiągnięcia, nagrody i finansowanie</h2>
+<div class="box">
+<ul class="achievements">
+<li><strong>2026 — NCN PRELUDIUM grant:</strong> Adam Maskalaniec, principal investigator of <em>k-contact formulation of relativistic hydrodynamics</em> (<em>k-kontaktowe sformułowanie hydrodynamiki relatywistycznej</em>), project no. 2026/61/N/ST1/05287, hosted by IM PAN, with Javier de Lucas as scientific mentor.</li>
+<li><strong>2026 — Doctoral distinction and international career:</strong> Bartosz M. Zawora completed his doctorate with distinction and joined the research environment at <a href="https://wis.kuleuven.be/meetkunde/Members">KU Leuven</a>.</li>
+<li><strong>2025 — International research recognition:</strong> Julia Lange and Bartosz M. Zawora received the Honourable Mention in the Building Bridges category at GSI 2025 in Saint-Malo for their work on exact symplectic reduction and energy hypersurfaces. <a href="https://franknielsen.github.io/GSI/">Conference awards</a>.</li>
+<li><strong>2024 — Teaching distinction:</strong> Julia Lange, Faculty of Physics, University of Warsaw. <a href="https://m.fuw.edu.pl/nagrody-wydzialu-fizyki.html">Faculty awards</a>.</li>
+<li><strong>2022 — Teaching award nomination:</strong> Bartosz M. Zawora, for Analysis IIR classes in the 2021/22 summer semester. <a href="https://bmzawora.github.io/">Researcher's profile</a>.</li>
+<li><strong>2021/22 — Joanna z Gwiżdżów and Jerzy Glazer Award:</strong> Bartosz M. Zawora, for his 2021 master's thesis on a time-dependent energy–momentum method; listed in the faculty's 2022 awards register. <a href="https://m.fuw.edu.pl/nagrody-wydzialu-fizyki.html">Faculty awards</a>.</li>
+<li><strong>2021 — Dean's research award:</strong> Javier de Lucas, Faculty of Physics, University of Warsaw; <strong>2023 — Simons–CRM Professorship</strong>, Montréal.</li>
+<li><strong>Earlier doctoral supervision:</strong> Cristina Sardón-Muñoz (2015), doctoral thesis with distinction and University of Salamanca doctoral thesis prize; D. Wysocki (2023), doctorate on Lie bialgebras. <a href="detailed.html#students">Supervision record</a>.</li>
+</ul>
+<p lang="pl" class="small">Do najważniejszych osiągnięć należą: grant PRELUDIUM Adama Maskalańca (2026), doktorat z wyróżnieniem Bartosza Zawory (2026), wspólne wyróżnienie Julii Lange i Bartosza Zawory na GSI 2025, wyróżnienia dydaktyczne oraz nagroda Glazerów za pracę magisterską. Wcześniejsi doktoranci również uzyskali wyróżnienia i nagrody za rozprawy doktorskie.</p>
+</div>
+<h3>Selected joint research outcomes / Wybrane wspólne publikacje</h3>
+<ul>
+<li>J. de Lucas, X. Rivas, T. Sobczak, <a href="https://doi.org/10.1088/1751-8121/aec702">Foundations on k-contact geometry</a>, <em>Journal of Physics A</em> 59 (2026), 495201.</li>
+<li>J. de Lucas, X. Rivas, T. Sobczak, <a href="https://doi.org/10.1142/S2972458926400022">k-contact Lie systems: theory and applications</a>, <em>Geometric Mechanics</em> (2026).</li>
+<li>J. de Lucas, J. Lange, X. Rivas, C. Sardón, <a href="https://doi.org/10.1088/1751-8121/ae9b8c">Hamilton–Jacobi theory for non-conservative field theories in the k-contact framework</a>, <em>Journal of Physics A</em> 59 (2026), 355202.</li>
+<li>M. Hontarenko, J. de Lucas, A. Maskalaniec, <a href="https://doi.org/10.1088/1751-8121/ae4078">A k-contact geometrical approach to pseudo-gauge transformation</a>, <em>Journal of Physics A</em> 59 (2026), 075201.</li>
+<li>L. Colombo, J. de Lucas, X. Rivas, B. Zawora, <a href="https://doi.org/10.1007/s00332-025-10135-w">An energy-momentum method for ordinary differential equations with an underlying k-polysymplectic manifold</a>, <em>Journal of Nonlinear Science</em> 35 (2025), 42.</li>
+<li>J. de Lucas, A. Maskalaniec, B.M. Zawora, <a href="https://doi.org/10.1007/s44198-024-00225-w">Cosymplectic geometry, reductions, and energy–momentum methods with applications</a>, <em>Journal of Nonlinear Mathematical Physics</em> 31 (2024), 64.</li>
+<li>J. de Lucas, X. Rivas, S. Vilariño, B.M. Zawora, <a href="https://doi.org/10.1016/j.geomphys.2023.104899">On k-polycosymplectic Marsden–Weinstein reductions</a>, <em>Journal of Geometry and Physics</em> 191 (2023), 104899.</li>
+</ul>
+<p><a href="detailed.html#publications">Full list of publications and forthcoming work</a>.</p>
+</section>
+<section id="activities">
+<h2>Research programme and international activities / Program badawczy i współpraca</h2>
+<div class="two"><div class="box"><h3>Research themes</h3><ul><li>Intrinsic k-contact geometry and dissipative field theories.</li><li>Jet bundles, PDEs, characteristics and higher-order variational principles.</li><li>Geometric reduction, stability and Hamilton–Jacobi theory.</li><li>Lie systems, superposition principles, symmetries and integrability.</li><li>Lie groupoids, Lie algebroids and graded geometry.</li></ul></div><div class="box"><h3>Seminars and training</h3><ul><li><a href="https://www.gamma-seminar.com/">Weekly international GAMMA Seminar</a> and <a href="https://www.youtube.com/@GammaSeminar">open video archive</a>.</li><li><a href="https://readinggroupoid.org/talks.html">Reading Groupoid</a>, on Lie groupoids and Lie algebroids.</li><li>Monographic courses in geometric mechanics and guided student research at the Faculty of Physics.</li><li>International scientific exchange with URV, UPC, University of Zaragoza, KU Leuven, IM PAN, University of Łódź and CRM Montréal.</li></ul></div></div>
+<h3>Selected events</h3><ul>
+<li><strong>February 2024:</strong> XVIII International Young Researchers Workshop in Geometry, Dynamics and Field Theory, University of Warsaw.</li>
+<li><strong>October 2025:</strong> <a href="https://conference-gsi.org/gsi-2025/program/29-october-2025/">GSI 2025</a>, Saint-Malo — session on geometric approaches to differential equations and contributions by group members.</li>
+<li><strong>6–8 July 2026:</strong> 2nd International Workshop on Geometric Field Theory, University of Warsaw.</li>
+<li><strong>17–18 December 2026 (scheduled):</strong> <a href="https://www.contactgeom2026.uni.lodz.pl/">International Workshop on k-Contact Geometry and Applications</a>, University of Łódź.</li></ul>
+<p>GAMMA has hosted internationally recognised researchers, including Rui Loja Fernandes, Henrique Bursztyn, Manuel de León and Marco Zambon. The seminar connects current research with the training of young scientists.</p>
+<p lang="pl" class="small">Program obejmuje geometrię k-kontaktową, geometrię wiązek dżetów, równania różniczkowe, redukcje, układy Liego i geometryczną teorię pól. Cotygodniowe seminarium, grupa czytelnicza, kursy monograficzne oraz warsztaty międzynarodowe umożliwiają włączanie studentów i doktorantów w działalność naukową.</p>
+</section>
 
     <section id="students">
       <h2>Student formation and early research experience</h2>
@@ -238,7 +305,7 @@
       <h3>Research profile and academic activities of prof. Javier de Lucas Araujo</h3>
       <p>
         I am a mathematician working at the interface between <strong>differential geometry</strong> and
-        <strong>mathematical physics</strong>, currently affiliated with the <strong>Faculty of Physics, University of Warsaw</strong> and related to the Centre de Recherches Mathematiques of the Unviersity of Montreal.
+        <strong>mathematical physics</strong>, currently affiliated with the <strong>Faculty of Physics, University of Warsaw</strong> and an external associate member of the Centre de Recherches Mathématiques (CRM), Montréal.
         Alongside my individual research, I actively lead a <strong>research group composed of undergraduate students, PhD candidates,
         and early-career researchers</strong>, with whom I collaborate on both foundational and applied problems in geometric mechanics.
       </p>
@@ -331,7 +398,7 @@
       <h2>CRM collaboration</h2>
       <ul>
         <li>
-          I am a external member of the <strong>Centre de Recherches Mathématiques (CRM)</strong> at the University of Montreal,
+          I am an external associate member of the <strong>Centre de Recherches Mathématiques (CRM)</strong> at the University of Montreal,
           within the <strong>Mathematical Physics and Geometry</strong> research group.
         </li>
         <li>
@@ -351,9 +418,9 @@
       <h2>Links</h2>
       <ul>
         <li><strong>Gamma seminar YouTube channel:</strong> <a href="https://www.youtube.com/@GammaSeminar">GammaSeminar</a></li>
-        <li><strong>Gamma seminar website:</strong> <a href="https://www.fuw.edu.pl/KMMF/gamma/">fuw.edu.pl/KMMF/gamma</a></li>
-        <li><strong>Main website:</strong> <a href="https://www.fuw.edu.pl/~delucas/">/~delucas/</a></li>
-        <li><strong>Detailed CV (PDF):</strong> <a href="https://www.fuw.edu.pl/~delucas/Curric-Eng.pdf">Curric-Eng.pdf</a></li>
+        <li><strong>Gamma seminar website:</strong> <a href="https://www.gamma-seminar.com/">gamma-seminar.com</a></li>
+        <li><strong>Main website:</strong> <a href="index.html">Personal homepage</a></li>
+        <li><strong>Detailed CV (PDF):</strong> <a href="Curric-Eng.pdf">Curric-Eng.pdf</a></li>
       </ul>
     </section>
   </main>
